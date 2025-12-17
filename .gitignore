@@ -1,0 +1,37 @@
+# 数据缓存目录
+data_cache/
+
+# Python缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 回测结果文件（可选择性忽略）
+*.csv
+*.xlsx
+backtest_data.json
+backtest_data.js
+optimization_results.csv
+price_analysis.csv
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log

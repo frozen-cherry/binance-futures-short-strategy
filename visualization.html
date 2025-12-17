@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>币安新币做空策略回测可视化</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <script
+        src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns@3.0.0/dist/chartjs-adapter-date-fns.bundle.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .header {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .header h1 {
+            color: #2d3748;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .header .subtitle {
+            color: #718096;
+            font-size: 16px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-card .label {
+            color: #718096;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .stat-card .value {
+            color: #2d3748;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .stat-card.positive .value {
+            color: #48bb78;
+        }
+
+        .stat-card.negative .value {
+            color: #f56565;
+        }
+
+        .controls {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .controls label {
+            display: block;
+            color: #2d3748;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .controls select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            font-size: 16px;
+            background: white;
+            cursor: pointer;
+            transition: border-color 0.3s;
+        }
+
+        .controls select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .chart-container {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        .trade-info {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .trade-info h3 {
+            color: #2d3748;
+            margin-bottom: 15px;
+        }
+
+        .trade-list {
+            display: grid;
+            gap: 10px;
+        }
+
+        .trade-item {
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+            background: #f7fafc;
+            transition: transform 0.2s;
+        }
+
+        .trade-item:hover {
+            transform: translateX(5px);
+        }
+
+        .trade-item.profit {
+            border-left-color: #48bb78;
+            background: #f0fff4;
+        }
+
+        .trade-item.loss {
+            border-left-color: #f56565;
+            background: #fff5f5;
+        }
+
+        .trade-item .trade-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .trade-item .trade-details {
+            font-size: 14px;
+            color: #718096;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: white;
+            font-size: 18px;
+        }
+
+        .legend {
+            display: flex;
+            gap: 20px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            color: #4a5568;
+        }
+
+        .legend-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+
+        .legend-dot.entry {
+            background: #48bb78;
+        }
+
+        .legend-dot.exit-profit {
+            background: #4299e1;
+        }
+
+        .legend-dot.exit-loss {
+            background: #f56565;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎯 币安新币做空策略回测可视化</h1>
+            <p class="subtitle">早期做空策略 - 上线3天后入场，抓住初期泡沫</p>
+        </div>
+
+        <div class="stats" id="stats">
+            <div class="stat-card">
+                <div class="label">总交易次数</div>
+                <div class="value">-</div>
+            </div>
+            <div class="stat-card positive">
+                <div class="label">胜率</div>
+                <div class="value">-</div>
+            </div>
+            <div class="stat-card positive">
+                <div class="label">总盈亏</div>
+                <div class="value">-</div>
+            </div>
+            <div class="stat-card">
+                <div class="label">盈亏比</div>
+                <div class="value">-</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <label for="symbolSelect">选择币种查看详情：</label>
+            <select id="symbolSelect">
+                <option value="">加载中...</option>
+            </select>
+        </div>
+
+        <div class="chart-container">
+            <canvas id="priceChart"></canvas>
+            <div class="legend">
+                <div class="legend-item">
+                    <div class="legend-dot entry"></div>
+                    <span>做空入场</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-dot exit-profit"></div>
+                    <span>止盈出场</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-dot exit-loss"></div>
+                    <span>止损/超时出场</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="trade-info">
+            <h3>交易记录</h3>
+            <div class="trade-list" id="tradeList">
+                <p style="color: #718096;">请选择币种查看交易记录</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="backtest_data.js"></script>
+    <script>
+        let chart = null;
+        let allData = null;
+
+        // 加载数据
+        function loadData() {
+            try {
+                // 直接使用全局变量 BACKTEST_DATA
+                allData = BACKTEST_DATA;
+
+                // 更新统计数据
+                updateStats(allData.summary);
+
+                // 填充币种选择器
+                const select = document.getElementById('symbolSelect');
+                select.innerHTML = '<option value="">-- 选择币种 --</option>';
+
+                // 按总盈亏排序
+                const sortedSymbols = Object.keys(allData.symbols).sort((a, b) => {
+                    return allData.symbols[b].total_pnl - allData.symbols[a].total_pnl;
+                });
+
+                sortedSymbols.forEach(symbol => {
+                    const data = allData.symbols[symbol];
+                    const option = document.createElement('option');
+                    option.value = symbol;
+                    option.textContent = `${symbol} (${data.trades.length}笔, ${data.total_pnl > 0 ? '+' : ''}${data.total_pnl.toFixed(2)}%)`;
+                    select.appendChild(option);
+                });
+
+                select.addEventListener('change', (e) => {
+                    if (e.target.value) {
+                        displaySymbol(e.target.value);
+                    }
+                });
+
+            } catch (error) {
+                console.error('加载数据失败:', error);
+                document.getElementById('symbolSelect').innerHTML = '<option>数据加载失败</option>';
+            }
+        }
+
+        function updateStats(summary) {
+            const stats = document.querySelectorAll('.stat-card');
+            stats[0].querySelector('.value').textContent = summary.total_trades;
+            stats[1].querySelector('.value').textContent = summary.win_rate.toFixed(2) + '%';
+            stats[2].querySelector('.value').textContent = (summary.total_pnl > 0 ? '+' : '') + summary.total_pnl.toFixed(2) + '%';
+            stats[3].querySelector('.value').textContent = summary.profit_factor.toFixed(2);
+
+            if (summary.total_pnl > 0) {
+                stats[2].classList.add('positive');
+            } else {
+                stats[2].classList.add('negative');
+            }
+        }
+
+        function displaySymbol(symbol) {
+            const data = allData.symbols[symbol];
+
+            // 显示K线图
+            displayChart(symbol, data);
+
+            // 显示交易记录
+            displayTrades(data.trades);
+        }
+
+        function displayChart(symbol, data) {
+            const ctx = document.getElementById('priceChart').getContext('2d');
+
+            if (chart) {
+                chart.destroy();
+            }
+
+            // 准备K线数据
+            const candleData = data.klines.map(k => ({
+                x: new Date(k.date),
+                o: k.open,
+                h: k.high,
+                l: k.low,
+                c: k.close
+            }));
+
+            // 准备交易标记
+            const entryPoints = data.trades.map(t => ({
+                x: new Date(t.entry_date),
+                y: t.entry_price
+            }));
+
+            const exitPointsProfit = data.trades
+                .filter(t => t.pnl_pct > 0)
+                .map(t => ({
+                    x: new Date(t.exit_date),
+                    y: t.exit_price
+                }));
+
+            const exitPointsLoss = data.trades
+                .filter(t => t.pnl_pct <= 0)
+                .map(t => ({
+                    x: new Date(t.exit_date),
+                    y: t.exit_price
+                }));
+
+            chart = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    datasets: [
+                        {
+                            label: '收盘价',
+                            data: candleData.map(c => ({ x: c.x, y: c.c })),
+                            borderColor: '#667eea',
+                            backgroundColor: 'rgba(102, 126, 234, 0.1)',
+                            fill: true,
+                            tension: 0.1
+                        },
+                        {
+                            label: '做空入场',
+                            data: entryPoints,
+                            backgroundColor: '#48bb78',
+                            borderColor: '#48bb78',
+                            pointRadius: 8,
+                            pointHoverRadius: 10,
+                            showLine: false
+                        },
+                        {
+                            label: '止盈出场',
+                            data: exitPointsProfit,
+                            backgroundColor: '#4299e1',
+                            borderColor: '#4299e1',
+                            pointRadius: 8,
+                            pointHoverRadius: 10,
+                            showLine: false
+                        },
+                        {
+                            label: '止损/超时',
+                            data: exitPointsLoss,
+                            backgroundColor: '#f56565',
+                            borderColor: '#f56565',
+                            pointRadius: 8,
+                            pointHoverRadius: 10,
+                            showLine: false
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: true,
+                    aspectRatio: 2,
+                    plugins: {
+                        title: {
+                            display: true,
+                            text: `${symbol} 价格走势与交易点位`,
+                            font: { size: 18, weight: 'bold' }
+                        },
+                        legend: {
+                            display: false
+                        },
+                        tooltip: {
+                            mode: 'nearest',
+                            intersect: false
+                        }
+                    },
+                    scales: {
+                        x: {
+                            type: 'time',
+                            time: {
+                                unit: 'day'
+                            },
+                            title: {
+                                display: true,
+                                text: '日期'
+                            }
+                        },
+                        y: {
+                            title: {
+                                display: true,
+                                text: '价格 (USDT)'
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        function displayTrades(trades) {
+            const tradeList = document.getElementById('tradeList');
+            tradeList.innerHTML = '';
+
+            trades.forEach((trade, index) => {
+                const div = document.createElement('div');
+                div.className = `trade-item ${trade.pnl_pct > 0 ? 'profit' : 'loss'}`;
+
+                const pnlText = trade.pnl_pct > 0 ? `+${trade.pnl_pct.toFixed(2)}%` : `${trade.pnl_pct.toFixed(2)}%`;
+
+                div.innerHTML = `
+                    <div class="trade-header">
+                        <span>交易 #${index + 1}</span>
+                        <span style="color: ${trade.pnl_pct > 0 ? '#48bb78' : '#f56565'}; font-size: 18px;">${pnlText}</span>
+                    </div>
+                    <div class="trade-details">
+                        入场: ${trade.entry_date} @ $${trade.entry_price.toFixed(4)} → 
+                        出场: ${trade.exit_date} @ $${trade.exit_price.toFixed(4)} | 
+                        ${trade.exit_reason} | 持仓${trade.holding_days}天
+                    </div>
+                `;
+
+                tradeList.appendChild(div);
+            });
+        }
+
+        // 页面加载时初始化
+        loadData();
+    </script>
+</body>
+
+</html>

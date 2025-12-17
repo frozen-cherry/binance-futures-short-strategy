@@ -1,0 +1,1242 @@
+[
+  {
+    "symbol": "GRIFFAINUSDT",
+    "listing_date": "2025-01-02 08:00:00",
+    "listing_date_str": "2025-01-02 08:00:00"
+  },
+  {
+    "symbol": "ZEREBROUSDT",
+    "listing_date": "2025-01-02 08:00:00",
+    "listing_date_str": "2025-01-02 08:00:00"
+  },
+  {
+    "symbol": "BIOUSDT",
+    "listing_date": "2025-01-03 08:00:00",
+    "listing_date_str": "2025-01-03 08:00:00"
+  },
+  {
+    "symbol": "COOKIEUSDT",
+    "listing_date": "2025-01-07 08:00:00",
+    "listing_date_str": "2025-01-07 08:00:00"
+  },
+  {
+    "symbol": "ALCHUSDT",
+    "listing_date": "2025-01-07 08:00:00",
+    "listing_date_str": "2025-01-07 08:00:00"
+  },
+  {
+    "symbol": "SWARMSUSDT",
+    "listing_date": "2025-01-07 08:00:00",
+    "listing_date_str": "2025-01-07 08:00:00"
+  },
+  {
+    "symbol": "SONICUSDT",
+    "listing_date": "2025-01-08 08:00:00",
+    "listing_date_str": "2025-01-08 08:00:00"
+  },
+  {
+    "symbol": "DUSDT",
+    "listing_date": "2025-01-09 08:00:00",
+    "listing_date_str": "2025-01-09 08:00:00"
+  },
+  {
+    "symbol": "PROMUSDT",
+    "listing_date": "2025-01-15 08:00:00",
+    "listing_date_str": "2025-01-15 08:00:00"
+  },
+  {
+    "symbol": "SUSDT",
+    "listing_date": "2025-01-16 08:00:00",
+    "listing_date_str": "2025-01-16 08:00:00"
+  },
+  {
+    "symbol": "SOLVUSDT",
+    "listing_date": "2025-01-17 08:00:00",
+    "listing_date_str": "2025-01-17 08:00:00"
+  },
+  {
+    "symbol": "ARCUSDT",
+    "listing_date": "2025-01-17 08:00:00",
+    "listing_date_str": "2025-01-17 08:00:00"
+  },
+  {
+    "symbol": "AVAAIUSDT",
+    "listing_date": "2025-01-17 08:00:00",
+    "listing_date_str": "2025-01-17 08:00:00"
+  },
+  {
+    "symbol": "TRUMPUSDT",
+    "listing_date": "2025-01-18 08:00:00",
+    "listing_date_str": "2025-01-18 08:00:00"
+  },
+  {
+    "symbol": "MELANIAUSDT",
+    "listing_date": "2025-01-20 08:00:00",
+    "listing_date_str": "2025-01-20 08:00:00"
+  },
+  {
+    "symbol": "VTHOUSDT",
+    "listing_date": "2025-01-22 08:00:00",
+    "listing_date_str": "2025-01-22 08:00:00"
+  },
+  {
+    "symbol": "ANIMEUSDT",
+    "listing_date": "2025-01-23 08:00:00",
+    "listing_date_str": "2025-01-23 08:00:00"
+  },
+  {
+    "symbol": "VINEUSDT",
+    "listing_date": "2025-01-24 08:00:00",
+    "listing_date_str": "2025-01-24 08:00:00"
+  },
+  {
+    "symbol": "PIPPINUSDT",
+    "listing_date": "2025-01-24 08:00:00",
+    "listing_date_str": "2025-01-24 08:00:00"
+  },
+  {
+    "symbol": "VVVUSDT",
+    "listing_date": "2025-01-29 08:00:00",
+    "listing_date_str": "2025-01-29 08:00:00"
+  },
+  {
+    "symbol": "BERAUSDT",
+    "listing_date": "2025-02-06 08:00:00",
+    "listing_date_str": "2025-02-06 08:00:00"
+  },
+  {
+    "symbol": "TSTUSDT",
+    "listing_date": "2025-02-09 08:00:00",
+    "listing_date_str": "2025-02-09 08:00:00"
+  },
+  {
+    "symbol": "LAYERUSDT",
+    "listing_date": "2025-02-11 08:00:00",
+    "listing_date_str": "2025-02-11 08:00:00"
+  },
+  {
+    "symbol": "HEIUSDT",
+    "listing_date": "2025-02-13 08:00:00",
+    "listing_date_str": "2025-02-13 08:00:00"
+  },
+  {
+    "symbol": "B3USDT",
+    "listing_date": "2025-02-13 08:00:00",
+    "listing_date_str": "2025-02-13 08:00:00"
+  },
+  {
+    "symbol": "IPUSDT",
+    "listing_date": "2025-02-13 08:00:00",
+    "listing_date_str": "2025-02-13 08:00:00"
+  },
+  {
+    "symbol": "GPSUSDT",
+    "listing_date": "2025-02-17 08:00:00",
+    "listing_date_str": "2025-02-17 08:00:00"
+  },
+  {
+    "symbol": "SHELLUSDT",
+    "listing_date": "2025-02-17 08:00:00",
+    "listing_date_str": "2025-02-17 08:00:00"
+  },
+  {
+    "symbol": "KAITOUSDT",
+    "listing_date": "2025-02-20 08:00:00",
+    "listing_date_str": "2025-02-20 08:00:00"
+  },
+  {
+    "symbol": "KAITOUSDC",
+    "listing_date": "2025-03-05 08:00:00",
+    "listing_date_str": "2025-03-05 08:00:00"
+  },
+  {
+    "symbol": "IPUSDC",
+    "listing_date": "2025-03-05 08:00:00",
+    "listing_date_str": "2025-03-05 08:00:00"
+  },
+  {
+    "symbol": "TRUMPUSDC",
+    "listing_date": "2025-03-06 08:00:00",
+    "listing_date_str": "2025-03-06 08:00:00"
+  },
+  {
+    "symbol": "ADAUSDC",
+    "listing_date": "2025-03-06 08:00:00",
+    "listing_date_str": "2025-03-06 08:00:00"
+  },
+  {
+    "symbol": "REDUSDT",
+    "listing_date": "2025-03-06 08:00:00",
+    "listing_date_str": "2025-03-06 08:00:00"
+  },
+  {
+    "symbol": "PNUTUSDC",
+    "listing_date": "2025-03-07 08:00:00",
+    "listing_date_str": "2025-03-07 08:00:00"
+  },
+  {
+    "symbol": "HBARUSDC",
+    "listing_date": "2025-03-07 08:00:00",
+    "listing_date_str": "2025-03-07 08:00:00"
+  },
+  {
+    "symbol": "VICUSDT",
+    "listing_date": "2025-03-12 08:00:00",
+    "listing_date_str": "2025-03-12 08:00:00"
+  },
+  {
+    "symbol": "EPICUSDT",
+    "listing_date": "2025-03-13 08:00:00",
+    "listing_date_str": "2025-03-13 08:00:00"
+  },
+  {
+    "symbol": "BMTUSDT",
+    "listing_date": "2025-03-17 08:00:00",
+    "listing_date_str": "2025-03-17 08:00:00"
+  },
+  {
+    "symbol": "MUBARAKUSDT",
+    "listing_date": "2025-03-17 08:00:00",
+    "listing_date_str": "2025-03-17 08:00:00"
+  },
+  {
+    "symbol": "FORMUSDT",
+    "listing_date": "2025-03-19 08:00:00",
+    "listing_date_str": "2025-03-19 08:00:00"
+  },
+  {
+    "symbol": "BIDUSDT",
+    "listing_date": "2025-03-20 08:00:00",
+    "listing_date_str": "2025-03-20 08:00:00"
+  },
+  {
+    "symbol": "TUTUSDT",
+    "listing_date": "2025-03-20 08:00:00",
+    "listing_date_str": "2025-03-20 08:00:00"
+  },
+  {
+    "symbol": "BROCCOLI714USDT",
+    "listing_date": "2025-03-21 08:00:00",
+    "listing_date_str": "2025-03-21 08:00:00"
+  },
+  {
+    "symbol": "BRUSDT",
+    "listing_date": "2025-03-21 08:00:00",
+    "listing_date_str": "2025-03-21 08:00:00"
+  },
+  {
+    "symbol": "PLUMEUSDT",
+    "listing_date": "2025-03-21 08:00:00",
+    "listing_date_str": "2025-03-21 08:00:00"
+  },
+  {
+    "symbol": "SIRENUSDT",
+    "listing_date": "2025-03-22 08:00:00",
+    "listing_date_str": "2025-03-22 08:00:00"
+  },
+  {
+    "symbol": "BANANAS31USDT",
+    "listing_date": "2025-03-22 08:00:00",
+    "listing_date_str": "2025-03-22 08:00:00"
+  },
+  {
+    "symbol": "NILUSDT",
+    "listing_date": "2025-03-24 08:00:00",
+    "listing_date_str": "2025-03-24 08:00:00"
+  },
+  {
+    "symbol": "PARTIUSDT",
+    "listing_date": "2025-03-25 08:00:00",
+    "listing_date_str": "2025-03-25 08:00:00"
+  },
+  {
+    "symbol": "JELLYJELLYUSDT",
+    "listing_date": "2025-03-26 08:00:00",
+    "listing_date_str": "2025-03-26 08:00:00"
+  },
+  {
+    "symbol": "MAVIAUSDT",
+    "listing_date": "2025-03-26 08:00:00",
+    "listing_date_str": "2025-03-26 08:00:00"
+  },
+  {
+    "symbol": "PAXGUSDT",
+    "listing_date": "2025-03-27 08:00:00",
+    "listing_date_str": "2025-03-27 08:00:00"
+  },
+  {
+    "symbol": "WALUSDT",
+    "listing_date": "2025-03-27 08:00:00",
+    "listing_date_str": "2025-03-27 08:00:00"
+  },
+  {
+    "symbol": "FUNUSDT",
+    "listing_date": "2025-03-31 08:00:00",
+    "listing_date_str": "2025-03-31 08:00:00"
+  },
+  {
+    "symbol": "MLNUSDT",
+    "listing_date": "2025-03-31 08:00:00",
+    "listing_date_str": "2025-03-31 08:00:00"
+  },
+  {
+    "symbol": "GUNUSDT",
+    "listing_date": "2025-03-31 08:00:00",
+    "listing_date_str": "2025-03-31 08:00:00"
+  },
+  {
+    "symbol": "ATHUSDT",
+    "listing_date": "2025-04-02 08:00:00",
+    "listing_date_str": "2025-04-02 08:00:00"
+  },
+  {
+    "symbol": "BABYUSDT",
+    "listing_date": "2025-04-05 08:00:00",
+    "listing_date_str": "2025-04-05 08:00:00"
+  },
+  {
+    "symbol": "FORTHUSDT",
+    "listing_date": "2025-04-08 08:00:00",
+    "listing_date_str": "2025-04-08 08:00:00"
+  },
+  {
+    "symbol": "PROMPTUSDT",
+    "listing_date": "2025-04-11 08:00:00",
+    "listing_date_str": "2025-04-11 08:00:00"
+  },
+  {
+    "symbol": "STOUSDT",
+    "listing_date": "2025-04-12 08:00:00",
+    "listing_date_str": "2025-04-12 08:00:00"
+  },
+  {
+    "symbol": "FHEUSDT",
+    "listing_date": "2025-04-12 08:00:00",
+    "listing_date_str": "2025-04-12 08:00:00"
+  },
+  {
+    "symbol": "KERNELUSDT",
+    "listing_date": "2025-04-14 08:00:00",
+    "listing_date_str": "2025-04-14 08:00:00"
+  },
+  {
+    "symbol": "WCTUSDT",
+    "listing_date": "2025-04-15 08:00:00",
+    "listing_date_str": "2025-04-15 08:00:00"
+  },
+  {
+    "symbol": "INITUSDT",
+    "listing_date": "2025-04-16 08:00:00",
+    "listing_date_str": "2025-04-16 08:00:00"
+  },
+  {
+    "symbol": "AERGOUSDT",
+    "listing_date": "2025-04-16 08:00:00",
+    "listing_date_str": "2025-04-16 08:00:00"
+  },
+  {
+    "symbol": "BANKUSDT",
+    "listing_date": "2025-04-18 08:00:00",
+    "listing_date_str": "2025-04-18 08:00:00"
+  },
+  {
+    "symbol": "EPTUSDT",
+    "listing_date": "2025-04-21 08:00:00",
+    "listing_date_str": "2025-04-21 08:00:00"
+  },
+  {
+    "symbol": "DEEPUSDT",
+    "listing_date": "2025-04-22 08:00:00",
+    "listing_date_str": "2025-04-22 08:00:00"
+  },
+  {
+    "symbol": "HYPERUSDT",
+    "listing_date": "2025-04-22 08:00:00",
+    "listing_date_str": "2025-04-22 08:00:00"
+  },
+  {
+    "symbol": "JSTUSDT",
+    "listing_date": "2025-04-28 08:00:00",
+    "listing_date_str": "2025-04-28 08:00:00"
+  },
+  {
+    "symbol": "SIGNUSDT",
+    "listing_date": "2025-04-28 08:00:00",
+    "listing_date_str": "2025-04-28 08:00:00"
+  },
+  {
+    "symbol": "PUNDIXUSDT",
+    "listing_date": "2025-04-30 08:00:00",
+    "listing_date_str": "2025-04-30 08:00:00"
+  },
+  {
+    "symbol": "CTKUSDT",
+    "listing_date": "2025-04-30 08:00:00",
+    "listing_date_str": "2025-04-30 08:00:00"
+  },
+  {
+    "symbol": "AIOTUSDT",
+    "listing_date": "2025-04-30 08:00:00",
+    "listing_date_str": "2025-04-30 08:00:00"
+  },
+  {
+    "symbol": "DOLOUSDT",
+    "listing_date": "2025-05-01 08:00:00",
+    "listing_date_str": "2025-05-01 08:00:00"
+  },
+  {
+    "symbol": "HAEDALUSDT",
+    "listing_date": "2025-05-01 08:00:00",
+    "listing_date_str": "2025-05-01 08:00:00"
+  },
+  {
+    "symbol": "SXTUSDT",
+    "listing_date": "2025-05-02 08:00:00",
+    "listing_date_str": "2025-05-02 08:00:00"
+  },
+  {
+    "symbol": "ASRUSDT",
+    "listing_date": "2025-05-06 08:00:00",
+    "listing_date_str": "2025-05-06 08:00:00"
+  },
+  {
+    "symbol": "ALPINEUSDT",
+    "listing_date": "2025-05-06 08:00:00",
+    "listing_date_str": "2025-05-06 08:00:00"
+  },
+  {
+    "symbol": "B2USDT",
+    "listing_date": "2025-05-06 08:00:00",
+    "listing_date_str": "2025-05-06 08:00:00"
+  },
+  {
+    "symbol": "SYRUPUSDT",
+    "listing_date": "2025-05-07 08:00:00",
+    "listing_date_str": "2025-05-07 08:00:00"
+  },
+  {
+    "symbol": "DOODUSDT",
+    "listing_date": "2025-05-09 08:00:00",
+    "listing_date_str": "2025-05-09 08:00:00"
+  },
+  {
+    "symbol": "OGUSDT",
+    "listing_date": "2025-05-12 08:00:00",
+    "listing_date_str": "2025-05-12 08:00:00"
+  },
+  {
+    "symbol": "ZKJUSDT",
+    "listing_date": "2025-05-13 08:00:00",
+    "listing_date_str": "2025-05-13 08:00:00"
+  },
+  {
+    "symbol": "SKYAIUSDT",
+    "listing_date": "2025-05-13 08:00:00",
+    "listing_date_str": "2025-05-13 08:00:00"
+  },
+  {
+    "symbol": "NXPCUSDT",
+    "listing_date": "2025-05-15 08:00:00",
+    "listing_date_str": "2025-05-15 08:00:00"
+  },
+  {
+    "symbol": "CVCUSDT",
+    "listing_date": "2025-05-16 08:00:00",
+    "listing_date_str": "2025-05-16 08:00:00"
+  },
+  {
+    "symbol": "AGTUSDT",
+    "listing_date": "2025-05-20 08:00:00",
+    "listing_date_str": "2025-05-20 08:00:00"
+  },
+  {
+    "symbol": "AWEUSDT",
+    "listing_date": "2025-05-21 08:00:00",
+    "listing_date_str": "2025-05-21 08:00:00"
+  },
+  {
+    "symbol": "BUSDT",
+    "listing_date": "2025-05-22 08:00:00",
+    "listing_date_str": "2025-05-22 08:00:00"
+  },
+  {
+    "symbol": "SOONUSDT",
+    "listing_date": "2025-05-23 08:00:00",
+    "listing_date_str": "2025-05-23 08:00:00"
+  },
+  {
+    "symbol": "HUMAUSDT",
+    "listing_date": "2025-05-26 08:00:00",
+    "listing_date_str": "2025-05-26 08:00:00"
+  },
+  {
+    "symbol": "AUSDT",
+    "listing_date": "2025-05-28 08:00:00",
+    "listing_date_str": "2025-05-28 08:00:00"
+  },
+  {
+    "symbol": "SOPHUSDT",
+    "listing_date": "2025-05-28 08:00:00",
+    "listing_date_str": "2025-05-28 08:00:00"
+  },
+  {
+    "symbol": "MERLUSDT",
+    "listing_date": "2025-05-29 08:00:00",
+    "listing_date_str": "2025-05-29 08:00:00"
+  },
+  {
+    "symbol": "HYPEUSDT",
+    "listing_date": "2025-05-30 08:00:00",
+    "listing_date_str": "2025-05-30 08:00:00"
+  },
+  {
+    "symbol": "BDXNUSDT",
+    "listing_date": "2025-06-03 08:00:00",
+    "listing_date_str": "2025-06-03 08:00:00"
+  },
+  {
+    "symbol": "PUFFERUSDT",
+    "listing_date": "2025-06-04 08:00:00",
+    "listing_date_str": "2025-06-04 08:00:00"
+  },
+  {
+    "symbol": "1000000BOBUSDT",
+    "listing_date": "2025-06-05 08:00:00",
+    "listing_date_str": "2025-06-05 08:00:00"
+  },
+  {
+    "symbol": "LAUSDT",
+    "listing_date": "2025-06-05 08:00:00",
+    "listing_date_str": "2025-06-05 08:00:00"
+  },
+  {
+    "symbol": "HOMEUSDT",
+    "listing_date": "2025-06-10 08:00:00",
+    "listing_date_str": "2025-06-10 08:00:00"
+  },
+  {
+    "symbol": "RESOLVUSDT",
+    "listing_date": "2025-06-10 08:00:00",
+    "listing_date_str": "2025-06-10 08:00:00"
+  },
+  {
+    "symbol": "TAIKOUSDT",
+    "listing_date": "2025-06-11 08:00:00",
+    "listing_date_str": "2025-06-11 08:00:00"
+  },
+  {
+    "symbol": "SQDUSDT",
+    "listing_date": "2025-06-11 08:00:00",
+    "listing_date_str": "2025-06-11 08:00:00"
+  },
+  {
+    "symbol": "PUMPBTCUSDT",
+    "listing_date": "2025-06-13 08:00:00",
+    "listing_date_str": "2025-06-13 08:00:00"
+  },
+  {
+    "symbol": "AAVEUSDC",
+    "listing_date": "2025-06-16 08:00:00",
+    "listing_date_str": "2025-06-16 08:00:00"
+  },
+  {
+    "symbol": "UNIUSDC",
+    "listing_date": "2025-06-16 08:00:00",
+    "listing_date_str": "2025-06-16 08:00:00"
+  },
+  {
+    "symbol": "SPKUSDT",
+    "listing_date": "2025-06-17 08:00:00",
+    "listing_date_str": "2025-06-17 08:00:00"
+  },
+  {
+    "symbol": "MYXUSDT",
+    "listing_date": "2025-06-18 08:00:00",
+    "listing_date_str": "2025-06-18 08:00:00"
+  },
+  {
+    "symbol": "FUSDT",
+    "listing_date": "2025-06-18 08:00:00",
+    "listing_date_str": "2025-06-18 08:00:00"
+  },
+  {
+    "symbol": "NEWTUSDT",
+    "listing_date": "2025-06-19 08:00:00",
+    "listing_date_str": "2025-06-19 08:00:00"
+  },
+  {
+    "symbol": "DMCUSDT",
+    "listing_date": "2025-06-24 08:00:00",
+    "listing_date_str": "2025-06-24 08:00:00"
+  },
+  {
+    "symbol": "HUSDT",
+    "listing_date": "2025-06-25 08:00:00",
+    "listing_date_str": "2025-06-25 08:00:00"
+  },
+  {
+    "symbol": "OLUSDT",
+    "listing_date": "2025-06-25 08:00:00",
+    "listing_date_str": "2025-06-25 08:00:00"
+  },
+  {
+    "symbol": "SAHARAUSDT",
+    "listing_date": "2025-06-26 08:00:00",
+    "listing_date_str": "2025-06-26 08:00:00"
+  },
+  {
+    "symbol": "BTCUSDT_251226",
+    "listing_date": "2025-06-27 08:00:00",
+    "listing_date_str": "2025-06-27 08:00:00"
+  },
+  {
+    "symbol": "ETHUSDT_251226",
+    "listing_date": "2025-06-27 08:00:00",
+    "listing_date_str": "2025-06-27 08:00:00"
+  },
+  {
+    "symbol": "ICNTUSDT",
+    "listing_date": "2025-07-03 08:00:00",
+    "listing_date_str": "2025-07-03 08:00:00"
+  },
+  {
+    "symbol": "BULLAUSDT",
+    "listing_date": "2025-07-04 08:00:00",
+    "listing_date_str": "2025-07-04 08:00:00"
+  },
+  {
+    "symbol": "IDOLUSDT",
+    "listing_date": "2025-07-04 08:00:00",
+    "listing_date_str": "2025-07-04 08:00:00"
+  },
+  {
+    "symbol": "MUSDT",
+    "listing_date": "2025-07-07 08:00:00",
+    "listing_date_str": "2025-07-07 08:00:00"
+  },
+  {
+    "symbol": "TANSSIUSDT",
+    "listing_date": "2025-07-09 08:00:00",
+    "listing_date_str": "2025-07-09 08:00:00"
+  },
+  {
+    "symbol": "PUMPUSDT",
+    "listing_date": "2025-07-10 08:00:00",
+    "listing_date_str": "2025-07-10 08:00:00"
+  },
+  {
+    "symbol": "CROSSUSDT",
+    "listing_date": "2025-07-10 08:00:00",
+    "listing_date_str": "2025-07-10 08:00:00"
+  },
+  {
+    "symbol": "AINUSDT",
+    "listing_date": "2025-07-10 08:00:00",
+    "listing_date_str": "2025-07-10 08:00:00"
+  },
+  {
+    "symbol": "CUSDT",
+    "listing_date": "2025-07-15 08:00:00",
+    "listing_date_str": "2025-07-15 08:00:00"
+  },
+  {
+    "symbol": "VELVETUSDT",
+    "listing_date": "2025-07-15 08:00:00",
+    "listing_date_str": "2025-07-15 08:00:00"
+  },
+  {
+    "symbol": "TACUSDT",
+    "listing_date": "2025-07-15 08:00:00",
+    "listing_date_str": "2025-07-15 08:00:00"
+  },
+  {
+    "symbol": "ERAUSDT",
+    "listing_date": "2025-07-17 08:00:00",
+    "listing_date_str": "2025-07-17 08:00:00"
+  },
+  {
+    "symbol": "TAUSDT",
+    "listing_date": "2025-07-21 08:00:00",
+    "listing_date_str": "2025-07-21 08:00:00"
+  },
+  {
+    "symbol": "PENGUUSDC",
+    "listing_date": "2025-07-23 08:00:00",
+    "listing_date_str": "2025-07-23 08:00:00"
+  },
+  {
+    "symbol": "CVXUSDT",
+    "listing_date": "2025-07-23 08:00:00",
+    "listing_date_str": "2025-07-23 08:00:00"
+  },
+  {
+    "symbol": "SLPUSDT",
+    "listing_date": "2025-07-23 08:00:00",
+    "listing_date_str": "2025-07-23 08:00:00"
+  },
+  {
+    "symbol": "ZORAUSDT",
+    "listing_date": "2025-07-25 08:00:00",
+    "listing_date_str": "2025-07-25 08:00:00"
+  },
+  {
+    "symbol": "TAGUSDT",
+    "listing_date": "2025-07-25 08:00:00",
+    "listing_date_str": "2025-07-25 08:00:00"
+  },
+  {
+    "symbol": "ZRCUSDT",
+    "listing_date": "2025-07-29 08:00:00",
+    "listing_date_str": "2025-07-29 08:00:00"
+  },
+  {
+    "symbol": "ESPORTSUSDT",
+    "listing_date": "2025-07-29 08:00:00",
+    "listing_date_str": "2025-07-29 08:00:00"
+  },
+  {
+    "symbol": "TREEUSDT",
+    "listing_date": "2025-07-29 08:00:00",
+    "listing_date_str": "2025-07-29 08:00:00"
+  },
+  {
+    "symbol": "A2ZUSDT",
+    "listing_date": "2025-07-30 08:00:00",
+    "listing_date_str": "2025-07-30 08:00:00"
+  },
+  {
+    "symbol": "PLAYUSDT",
+    "listing_date": "2025-07-31 08:00:00",
+    "listing_date_str": "2025-07-31 08:00:00"
+  },
+  {
+    "symbol": "NAORISUSDT",
+    "listing_date": "2025-07-31 08:00:00",
+    "listing_date_str": "2025-07-31 08:00:00"
+  },
+  {
+    "symbol": "TOWNSUSDT",
+    "listing_date": "2025-08-05 08:00:00",
+    "listing_date_str": "2025-08-05 08:00:00"
+  },
+  {
+    "symbol": "PROVEUSDT",
+    "listing_date": "2025-08-05 08:00:00",
+    "listing_date_str": "2025-08-05 08:00:00"
+  },
+  {
+    "symbol": "ALLUSDT",
+    "listing_date": "2025-08-06 08:00:00",
+    "listing_date_str": "2025-08-06 08:00:00"
+  },
+  {
+    "symbol": "INUSDT",
+    "listing_date": "2025-08-07 08:00:00",
+    "listing_date_str": "2025-08-07 08:00:00"
+  },
+  {
+    "symbol": "YALAUSDT",
+    "listing_date": "2025-08-07 08:00:00",
+    "listing_date_str": "2025-08-07 08:00:00"
+  },
+  {
+    "symbol": "CARVUSDT",
+    "listing_date": "2025-08-07 08:00:00",
+    "listing_date_str": "2025-08-07 08:00:00"
+  },
+  {
+    "symbol": "AIOUSDT",
+    "listing_date": "2025-08-13 08:00:00",
+    "listing_date_str": "2025-08-13 08:00:00"
+  },
+  {
+    "symbol": "XNYUSDT",
+    "listing_date": "2025-08-13 08:00:00",
+    "listing_date_str": "2025-08-13 08:00:00"
+  },
+  {
+    "symbol": "USELESSUSDT",
+    "listing_date": "2025-08-15 08:00:00",
+    "listing_date_str": "2025-08-15 08:00:00"
+  },
+  {
+    "symbol": "DAMUSDT",
+    "listing_date": "2025-08-18 08:00:00",
+    "listing_date_str": "2025-08-18 08:00:00"
+  },
+  {
+    "symbol": "CUDISUSDT",
+    "listing_date": "2025-08-20 08:00:00",
+    "listing_date_str": "2025-08-20 08:00:00"
+  },
+  {
+    "symbol": "SAPIENUSDT",
+    "listing_date": "2025-08-20 08:00:00",
+    "listing_date_str": "2025-08-20 08:00:00"
+  },
+  {
+    "symbol": "XPLUSDT",
+    "listing_date": "2025-08-22 08:00:00",
+    "listing_date_str": "2025-08-22 08:00:00"
+  },
+  {
+    "symbol": "WLFIUSDT",
+    "listing_date": "2025-08-23 08:00:00",
+    "listing_date_str": "2025-08-23 08:00:00"
+  },
+  {
+    "symbol": "BIOUSDC",
+    "listing_date": "2025-08-25 08:00:00",
+    "listing_date_str": "2025-08-25 08:00:00"
+  },
+  {
+    "symbol": "SOMIUSDT",
+    "listing_date": "2025-08-25 08:00:00",
+    "listing_date_str": "2025-08-25 08:00:00"
+  },
+  {
+    "symbol": "BASUSDT",
+    "listing_date": "2025-08-26 08:00:00",
+    "listing_date_str": "2025-08-26 08:00:00"
+  },
+  {
+    "symbol": "BTRUSDT",
+    "listing_date": "2025-08-27 08:00:00",
+    "listing_date_str": "2025-08-27 08:00:00"
+  },
+  {
+    "symbol": "MITOUSDT",
+    "listing_date": "2025-08-28 08:00:00",
+    "listing_date_str": "2025-08-28 08:00:00"
+  },
+  {
+    "symbol": "HEMIUSDT",
+    "listing_date": "2025-08-29 08:00:00",
+    "listing_date_str": "2025-08-29 08:00:00"
+  },
+  {
+    "symbol": "LINEAUSDT",
+    "listing_date": "2025-09-01 08:00:00",
+    "listing_date_str": "2025-09-01 08:00:00"
+  },
+  {
+    "symbol": "QUSDT",
+    "listing_date": "2025-09-02 08:00:00",
+    "listing_date_str": "2025-09-02 08:00:00"
+  },
+  {
+    "symbol": "ARIAUSDT",
+    "listing_date": "2025-09-03 08:00:00",
+    "listing_date_str": "2025-09-03 08:00:00"
+  },
+  {
+    "symbol": "TAKEUSDT",
+    "listing_date": "2025-09-03 08:00:00",
+    "listing_date_str": "2025-09-03 08:00:00"
+  },
+  {
+    "symbol": "PTBUSDT",
+    "listing_date": "2025-09-03 08:00:00",
+    "listing_date_str": "2025-09-03 08:00:00"
+  },
+  {
+    "symbol": "WLFIUSDC",
+    "listing_date": "2025-09-08 08:00:00",
+    "listing_date_str": "2025-09-08 08:00:00"
+  },
+  {
+    "symbol": "OPENUSDT",
+    "listing_date": "2025-09-08 08:00:00",
+    "listing_date_str": "2025-09-08 08:00:00"
+  },
+  {
+    "symbol": "FLOCKUSDT",
+    "listing_date": "2025-09-09 08:00:00",
+    "listing_date_str": "2025-09-09 08:00:00"
+  },
+  {
+    "symbol": "SKYUSDT",
+    "listing_date": "2025-09-09 08:00:00",
+    "listing_date_str": "2025-09-09 08:00:00"
+  },
+  {
+    "symbol": "AVNTUSDT",
+    "listing_date": "2025-09-09 08:00:00",
+    "listing_date_str": "2025-09-09 08:00:00"
+  },
+  {
+    "symbol": "HOLOUSDT",
+    "listing_date": "2025-09-11 08:00:00",
+    "listing_date_str": "2025-09-11 08:00:00"
+  },
+  {
+    "symbol": "XPINUSDT",
+    "listing_date": "2025-09-12 08:00:00",
+    "listing_date_str": "2025-09-12 08:00:00"
+  },
+  {
+    "symbol": "UBUSDT",
+    "listing_date": "2025-09-12 08:00:00",
+    "listing_date_str": "2025-09-12 08:00:00"
+  },
+  {
+    "symbol": "ZKCUSDT",
+    "listing_date": "2025-09-15 08:00:00",
+    "listing_date_str": "2025-09-15 08:00:00"
+  },
+  {
+    "symbol": "TOSHIUSDT",
+    "listing_date": "2025-09-17 08:00:00",
+    "listing_date_str": "2025-09-17 08:00:00"
+  },
+  {
+    "symbol": "STBLUSDT",
+    "listing_date": "2025-09-17 08:00:00",
+    "listing_date_str": "2025-09-17 08:00:00"
+  },
+  {
+    "symbol": "0GUSDT",
+    "listing_date": "2025-09-17 08:00:00",
+    "listing_date_str": "2025-09-17 08:00:00"
+  },
+  {
+    "symbol": "BARDUSDT",
+    "listing_date": "2025-09-18 08:00:00",
+    "listing_date_str": "2025-09-18 08:00:00"
+  },
+  {
+    "symbol": "ASTERUSDT",
+    "listing_date": "2025-09-19 08:00:00",
+    "listing_date_str": "2025-09-19 08:00:00"
+  },
+  {
+    "symbol": "TRADOORUSDT",
+    "listing_date": "2025-09-19 08:00:00",
+    "listing_date_str": "2025-09-19 08:00:00"
+  },
+  {
+    "symbol": "BLESSUSDT",
+    "listing_date": "2025-09-23 08:00:00",
+    "listing_date_str": "2025-09-23 08:00:00"
+  },
+  {
+    "symbol": "FLUIDUSDT",
+    "listing_date": "2025-09-24 08:00:00",
+    "listing_date_str": "2025-09-24 08:00:00"
+  },
+  {
+    "symbol": "COAIUSDT",
+    "listing_date": "2025-09-25 08:00:00",
+    "listing_date_str": "2025-09-25 08:00:00"
+  },
+  {
+    "symbol": "BTCUSDT_260327",
+    "listing_date": "2025-09-26 08:00:00",
+    "listing_date_str": "2025-09-26 08:00:00"
+  },
+  {
+    "symbol": "ETHUSDT_260327",
+    "listing_date": "2025-09-26 08:00:00",
+    "listing_date_str": "2025-09-26 08:00:00"
+  },
+  {
+    "symbol": "HANAUSDT",
+    "listing_date": "2025-09-26 08:00:00",
+    "listing_date_str": "2025-09-26 08:00:00"
+  },
+  {
+    "symbol": "MIRAUSDT",
+    "listing_date": "2025-09-26 08:00:00",
+    "listing_date_str": "2025-09-26 08:00:00"
+  },
+  {
+    "symbol": "AKEUSDT",
+    "listing_date": "2025-09-26 08:00:00",
+    "listing_date_str": "2025-09-26 08:00:00"
+  },
+  {
+    "symbol": "ORDERUSDT",
+    "listing_date": "2025-09-26 08:00:00",
+    "listing_date_str": "2025-09-26 08:00:00"
+  },
+  {
+    "symbol": "LIGHTUSDT",
+    "listing_date": "2025-09-27 08:00:00",
+    "listing_date_str": "2025-09-27 08:00:00"
+  },
+  {
+    "symbol": "XANUSDT",
+    "listing_date": "2025-09-29 08:00:00",
+    "listing_date_str": "2025-09-29 08:00:00"
+  },
+  {
+    "symbol": "FFUSDT",
+    "listing_date": "2025-09-29 08:00:00",
+    "listing_date_str": "2025-09-29 08:00:00"
+  },
+  {
+    "symbol": "VFYUSDT",
+    "listing_date": "2025-09-30 08:00:00",
+    "listing_date_str": "2025-09-30 08:00:00"
+  },
+  {
+    "symbol": "EDENUSDT",
+    "listing_date": "2025-09-30 08:00:00",
+    "listing_date_str": "2025-09-30 08:00:00"
+  },
+  {
+    "symbol": "NOMUSDT",
+    "listing_date": "2025-10-01 08:00:00",
+    "listing_date_str": "2025-10-01 08:00:00"
+  },
+  {
+    "symbol": "TRUTHUSDT",
+    "listing_date": "2025-10-01 08:00:00",
+    "listing_date_str": "2025-10-01 08:00:00"
+  },
+  {
+    "symbol": "2ZUSDT",
+    "listing_date": "2025-10-02 08:00:00",
+    "listing_date_str": "2025-10-02 08:00:00"
+  },
+  {
+    "symbol": "EVAAUSDT",
+    "listing_date": "2025-10-03 08:00:00",
+    "listing_date_str": "2025-10-03 08:00:00"
+  },
+  {
+    "symbol": "LYNUSDT",
+    "listing_date": "2025-10-06 08:00:00",
+    "listing_date_str": "2025-10-06 08:00:00"
+  },
+  {
+    "symbol": "KGENUSDT",
+    "listing_date": "2025-10-07 08:00:00",
+    "listing_date_str": "2025-10-07 08:00:00"
+  },
+  {
+    "symbol": "4USDT",
+    "listing_date": "2025-10-08 08:00:00",
+    "listing_date_str": "2025-10-08 08:00:00"
+  },
+  {
+    "symbol": "GIGGLEUSDT",
+    "listing_date": "2025-10-09 08:00:00",
+    "listing_date_str": "2025-10-09 08:00:00"
+  },
+  {
+    "symbol": "MONUSDT",
+    "listing_date": "2025-10-10 08:00:00",
+    "listing_date_str": "2025-10-10 08:00:00"
+  },
+  {
+    "symbol": "YBUSDT",
+    "listing_date": "2025-10-10 08:00:00",
+    "listing_date_str": "2025-10-10 08:00:00"
+  },
+  {
+    "symbol": "METUSDT",
+    "listing_date": "2025-10-11 08:00:00",
+    "listing_date_str": "2025-10-11 08:00:00"
+  },
+  {
+    "symbol": "EULUSDT",
+    "listing_date": "2025-10-13 08:00:00",
+    "listing_date_str": "2025-10-13 08:00:00"
+  },
+  {
+    "symbol": "ENSOUSDT",
+    "listing_date": "2025-10-14 08:00:00",
+    "listing_date_str": "2025-10-14 08:00:00"
+  },
+  {
+    "symbol": "CLOUSDT",
+    "listing_date": "2025-10-14 08:00:00",
+    "listing_date_str": "2025-10-14 08:00:00"
+  },
+  {
+    "symbol": "RECALLUSDT",
+    "listing_date": "2025-10-15 08:00:00",
+    "listing_date_str": "2025-10-15 08:00:00"
+  },
+  {
+    "symbol": "ZBTUSDT",
+    "listing_date": "2025-10-17 08:00:00",
+    "listing_date_str": "2025-10-17 08:00:00"
+  },
+  {
+    "symbol": "LABUSDT",
+    "listing_date": "2025-10-17 08:00:00",
+    "listing_date_str": "2025-10-17 08:00:00"
+  },
+  {
+    "symbol": "RIVERUSDT",
+    "listing_date": "2025-10-17 08:00:00",
+    "listing_date_str": "2025-10-17 08:00:00"
+  },
+  {
+    "symbol": "RVVUSDT",
+    "listing_date": "2025-10-18 08:00:00",
+    "listing_date_str": "2025-10-18 08:00:00"
+  },
+  {
+    "symbol": "币安人生USDT",
+    "listing_date": "2025-10-20 08:00:00",
+    "listing_date_str": "2025-10-20 08:00:00"
+  },
+  {
+    "symbol": "BLUAIUSDT",
+    "listing_date": "2025-10-21 08:00:00",
+    "listing_date_str": "2025-10-21 08:00:00"
+  },
+  {
+    "symbol": "TURTLEUSDT",
+    "listing_date": "2025-10-22 08:00:00",
+    "listing_date_str": "2025-10-22 08:00:00"
+  },
+  {
+    "symbol": "APRUSDT",
+    "listing_date": "2025-10-23 08:00:00",
+    "listing_date_str": "2025-10-23 08:00:00"
+  },
+  {
+    "symbol": "ONUSDT",
+    "listing_date": "2025-10-24 08:00:00",
+    "listing_date_str": "2025-10-24 08:00:00"
+  },
+  {
+    "symbol": "42USDT",
+    "listing_date": "2025-10-27 08:00:00",
+    "listing_date_str": "2025-10-27 08:00:00"
+  },
+  {
+    "symbol": "COMMONUSDT",
+    "listing_date": "2025-10-27 08:00:00",
+    "listing_date_str": "2025-10-27 08:00:00"
+  },
+  {
+    "symbol": "KITEUSDT",
+    "listing_date": "2025-10-29 08:00:00",
+    "listing_date_str": "2025-10-29 08:00:00"
+  },
+  {
+    "symbol": "ATUSDT",
+    "listing_date": "2025-10-29 08:00:00",
+    "listing_date_str": "2025-10-29 08:00:00"
+  },
+  {
+    "symbol": "CCUSDT",
+    "listing_date": "2025-10-31 08:00:00",
+    "listing_date_str": "2025-10-31 08:00:00"
+  },
+  {
+    "symbol": "MMTUSDT",
+    "listing_date": "2025-11-04 08:00:00",
+    "listing_date_str": "2025-11-04 08:00:00"
+  },
+  {
+    "symbol": "TRUSTUSDT",
+    "listing_date": "2025-11-05 08:00:00",
+    "listing_date_str": "2025-11-05 08:00:00"
+  },
+  {
+    "symbol": "UAIUSDT",
+    "listing_date": "2025-11-06 08:00:00",
+    "listing_date_str": "2025-11-06 08:00:00"
+  },
+  {
+    "symbol": "FOLKSUSDT",
+    "listing_date": "2025-11-06 08:00:00",
+    "listing_date_str": "2025-11-06 08:00:00"
+  },
+  {
+    "symbol": "STABLEUSDT",
+    "listing_date": "2025-11-06 08:00:00",
+    "listing_date_str": "2025-11-06 08:00:00"
+  },
+  {
+    "symbol": "JCTUSDT",
+    "listing_date": "2025-11-10 08:00:00",
+    "listing_date_str": "2025-11-10 08:00:00"
+  },
+  {
+    "symbol": "ALLOUSDT",
+    "listing_date": "2025-11-11 08:00:00",
+    "listing_date_str": "2025-11-11 08:00:00"
+  },
+  {
+    "symbol": "CLANKERUSDT",
+    "listing_date": "2025-11-12 08:00:00",
+    "listing_date_str": "2025-11-12 08:00:00"
+  },
+  {
+    "symbol": "BEATUSDT",
+    "listing_date": "2025-11-12 08:00:00",
+    "listing_date_str": "2025-11-12 08:00:00"
+  },
+  {
+    "symbol": "PIEVERSEUSDT",
+    "listing_date": "2025-11-14 08:00:00",
+    "listing_date_str": "2025-11-14 08:00:00"
+  },
+  {
+    "symbol": "SENTUSDT",
+    "listing_date": "2025-11-14 08:00:00",
+    "listing_date_str": "2025-11-14 08:00:00"
+  },
+  {
+    "symbol": "ZECUSDC",
+    "listing_date": "2025-11-19 08:00:00",
+    "listing_date_str": "2025-11-19 08:00:00"
+  },
+  {
+    "symbol": "BOBUSDT",
+    "listing_date": "2025-11-21 08:00:00",
+    "listing_date_str": "2025-11-21 08:00:00"
+  },
+  {
+    "symbol": "IRYSUSDT",
+    "listing_date": "2025-11-26 08:00:00",
+    "listing_date_str": "2025-11-26 08:00:00"
+  },
+  {
+    "symbol": "RLSUSDT",
+    "listing_date": "2025-12-02 08:00:00",
+    "listing_date_str": "2025-12-02 08:00:00"
+  },
+  {
+    "symbol": "POWERUSDT",
+    "listing_date": "2025-12-06 08:00:00",
+    "listing_date_str": "2025-12-06 08:00:00"
+  },
+  {
+    "symbol": "WETUSDT",
+    "listing_date": "2025-12-10 08:00:00",
+    "listing_date_str": "2025-12-10 08:00:00"
+  },
+  {
+    "symbol": "NIGHTUSDT",
+    "listing_date": "2025-12-10 08:00:00",
+    "listing_date_str": "2025-12-10 08:00:00"
+  },
+  {
+    "symbol": "XAUUSDT",
+    "listing_date": "2025-12-11 08:00:00",
+    "listing_date_str": "2025-12-11 08:00:00"
+  },
+  {
+    "symbol": "USUSDT",
+    "listing_date": "2025-12-12 08:00:00",
+    "listing_date_str": "2025-12-12 08:00:00"
+  },
+  {
+    "symbol": "CYSUSDT",
+    "listing_date": "2025-12-12 08:00:00",
+    "listing_date_str": "2025-12-12 08:00:00"
+  },
+  {
+    "symbol": "RAVEUSDT",
+    "listing_date": "2025-12-14 08:00:00",
+    "listing_date_str": "2025-12-14 08:00:00"
+  }
+]
