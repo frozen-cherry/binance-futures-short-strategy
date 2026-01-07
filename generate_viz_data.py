@@ -99,14 +99,20 @@ def generate_visualization_data():
         'symbols': symbols_data,
     }
     
-    # 保存为JSON
+    # 保存为JSON（用于其他用途）
     with open('backtest_data.json', 'w', encoding='utf-8') as f:
         json.dump(output_data, f, ensure_ascii=False, indent=2)
+    
+    # 保存为JavaScript文件（供HTML使用）
+    with open('backtest_data.js', 'w', encoding='utf-8') as f:
+        json_str = json.dumps(output_data, ensure_ascii=False, indent=2)
+        f.write(f'const BACKTEST_DATA = {json_str};\n')
     
     print(f"✅ 可视化数据已生成！")
     print(f"   - 币种数量: {len(symbols_data)}")
     print(f"   - 总交易数: {total_trades}")
-    print(f"   - 数据文件: backtest_data.json")
+    print(f"   - JSON文件: backtest_data.json")
+    print(f"   - JS文件: backtest_data.js")
     print(f"\n请打开 visualization.html 查看可视化结果")
 
 

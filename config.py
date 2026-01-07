@@ -19,8 +19,8 @@ class BacktestConfig:
     MIN_FUNDING_RATE: float = 0.0         # 最小资金费率
     
     # 出场条件参数 - 适应高波动
-    TAKE_PROFIT_PCT: float = 30.0         # 止盈30%（新币跌幅大）
-    STOP_LOSS_PCT: float = 15.0           # 止损15%（容忍波动）
+    TAKE_PROFIT_PCT: float = 50.0         # 止盈50%（新币跌幅大）
+    STOP_LOSS_PCT: float = 5.0           # 止损5%（容忍波动）
     MAX_HOLDING_DAYS: int = 30            # 最大持仓30天
     
     # 数据获取参数
