@@ -129,7 +129,8 @@ def backtest_symbol(symbol, listing_date, klines, funding_rates, config):
             if len(recent_klines) < config.LOOKBACK_DAYS * 0.8:
                 continue
             
-            price_percentile = np.percentile(recent_klines['high'], config.PRICE_PERCENTILE)
+            # 计算过去3天的收盘价95分位数
+            price_percentile = np.percentile(recent_klines['close'], config.PRICE_PERCENTILE)
             if current_price < price_percentile:
                 continue
             
